@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0584-find-customer-referee](https://github.com/MaskX21/leetcode-dsa/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/MaskX21/leetcode-dsa/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/MaskX21/leetcode-dsa/tree/master/0620-not-boring-movies) |
+| [0626-exchange-seats](https://github.com/MaskX21/leetcode-dsa/tree/master/0626-exchange-seats) |
 | [1148-article-views-i](https://github.com/MaskX21/leetcode-dsa/tree/master/1148-article-views-i) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/MaskX21/leetcode-dsa/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/MaskX21/leetcode-dsa/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
