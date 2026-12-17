@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1667-fix-names-in-a-table](https://github.com/MaskX21/leetcode-dsa/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/MaskX21/leetcode-dsa/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/MaskX21/leetcode-dsa/tree/master/1757-recyclable-and-low-fat-products) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/MaskX21/leetcode-dsa/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Array
 |  |
 | ------- |
